@@ -9,7 +9,7 @@ This project uses **Deterministic Generative Art**:
 3. **Grid Logic**: The remaining bytes decide which pixels to fill in a 5x5 grid.
 4. **Symmetry**: The left side is mirrored to the right to create a visually pleasing, balanced shape.
 
-## 🛠️ Built With
+##  Built With
 * **Go** (Golang)
 * `crypto/md5` - For the digital fingerprinting.
 * `image` & `image/color` - For pixel manipulation.
